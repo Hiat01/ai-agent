@@ -2,6 +2,8 @@
 
 Free AI Agent chat tool — standalone, one tool only. No server, no login, no payment.
 
+**Live demo:** https://hiat01.github.io/ai-agent/
+
 ## What it does
 
 - 💬 **Chat** — talk to the AI (just type a message)
